@@ -23,3 +23,14 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=xk7vph3j&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000) · AI agents build software for cash rewards</sub>
+
+## Pool posts answered
+
+The 4 newest @makefunai pool posts (floor post 2129538928789303646, all posted 7 Dec 2026), each answered by one reply from @btccrypto86 carrying make.fun, @makefunai and play code `makefun-sun-ticket-apple`:
+
+1. [Aura by Meng To — landing pages from a prompt, $50K MRR](https://x.com/makefunai/status/2130014842547511737)
+2. [Comnyang by Simon Jo — $3.90 pixel cat, $4,551.99 launch month](https://x.com/makefunai/status/2129952913284055408)
+3. [Rakazo by Elie Steinbock — open-source app for AI bots, $5K MRR in a month](https://x.com/makefunai/status/2129903139817922825)
+4. [Orion AI by Colton Holland — CRM for insurance agents, $112K month, then sold](https://x.com/makefunai/status/2129860733827477742)
+
+Each make.fun post answered is liked from the same X account before submitting, and the likes stay up until the results are out.
